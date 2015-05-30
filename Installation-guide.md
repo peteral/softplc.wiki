@@ -4,7 +4,7 @@ Using latest Java FX features available at the moment. Therefore minimum require
 
 The installation procedure is a simple next -> next -> next. The software is installed under **C:\Users\[current-user]\AppData\Local\Softplc**
 
-This folder contains logger.properties file for logger configuration and application log files.
+This folder contains logger.properties file for logger configuration (in sub-folder resources) and application log files.
 
 The start menu contains a shortcut to the wrapper softplc.exe.
 
