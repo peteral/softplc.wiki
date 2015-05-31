@@ -30,6 +30,8 @@ The about dialog shows currently detected comminication tasks. This helps to ver
 
 ![](https://github.com/peteral/softplc/blob/master/softplc/images/table-cpus.png)
 
+The CPU table shows the currently configured CPUs and presents means for their management.
+
 ![](https://github.com/peteral/softplc/blob/master/softplc/images/context-menu-cpu.png)
 
 # CPU Detail
