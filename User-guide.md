@@ -73,10 +73,17 @@ The context menu has following items:
 
 ![](https://github.com/peteral/softplc/blob/master/softplc/images/context-menu-memory-config.png)
 
+* **Add** - adds a new table row
+* **Add range** - shows the Add range dialog - see next paragraph
+* **Remove** - removes currently selected row
+* **Save snapshot** - not yet implemented
+* **Load snapshot** - not yet implemented
 
 ### Add range dialog
 
 ![](https://github.com/peteral/softplc/blob/master/softplc/images/add-range-dialog.png)
+
+The add range dialog simplifies adding multiple memory areas at once.
 
 ## Program management
 
