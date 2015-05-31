@@ -11,6 +11,12 @@ The main window is split into two areas:
 
 ![](https://github.com/peteral/softplc/blob/master/softplc/images/menu-file.png)
 
+The File menu contains the expected standard items:
+
+* **New** - creates a new empty PLC
+* **Save** - saves current configuration to disk
+* **Save As...* - 
+
 ![](https://github.com/peteral/softplc/blob/master/softplc/images/about-dialog.png)
 
 # CPU Table
