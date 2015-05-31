@@ -9,9 +9,9 @@ The main window is split into two areas:
 * **CPU list** on the left
 * **CPU details** on the right
 
-![](https://github.com/peteral/softplc/blob/master/softplc/images/menu-file.png)
-
 The File menu contains the expected standard items:
+
+![](https://github.com/peteral/softplc/blob/master/softplc/images/menu-file.png)
 
 * **New** - creates a new empty PLC
 * **Save** - saves current configuration to disk
@@ -43,9 +43,9 @@ Columns:
 * **Max Conn** - TODO
 * **Curr Conn** - TODO
 
-![](https://github.com/peteral/softplc/blob/master/softplc/images/context-menu-cpu.png)
-
 The CPU table context menu has following items:
+
+![](https://github.com/peteral/softplc/blob/master/softplc/images/context-menu-cpu.png)
 
 * **Add** - adds a new CPU to the PLC
 * **Delete** - 
