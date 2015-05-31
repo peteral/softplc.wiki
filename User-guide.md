@@ -45,6 +45,11 @@ Columns:
 
 ![](https://github.com/peteral/softplc/blob/master/softplc/images/context-menu-cpu.png)
 
+The CPU table context menu has following items:
+
+* **Add** - adds a new CPU to the PLC
+* **Delete** - 
+
 # CPU Detail
 
 ## Memory configuration
