@@ -48,7 +48,11 @@ The CPU table context menu has following items:
 ![](https://github.com/peteral/softplc/blob/master/softplc/images/context-menu-cpu.png)
 
 * **Add** - adds a new CPU to the PLC
-* **Delete** - 
+* **Delete** - deletes currently selected CPU from the PLC
+* **Start CPU** - starts currently selected CPU
+* **Stop CPU** - stops currently selected CPU
+* **Start All** - starts all CPUs
+* **Stop All** - stops all CPUs
 
 # CPU Detail
 
