@@ -12,3 +12,5 @@ Current functionality:
 - serves pluggable network protocols
 - manual access to memory via "variable tables"
 - GUI
+
+Using latest Java FX features available at the moment. Therefore minimum required Java version is **1.8.0_45**. 
