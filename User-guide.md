@@ -15,7 +15,10 @@ The File menu contains the expected standard items:
 
 * **New** - creates a new empty PLC
 * **Save** - saves current configuration to disk
-* **Save As...* - 
+* **Save As...** - saves current config to a new file
+* **Open** - opens a configuration file
+
+Note - last opened / saved file is opened automatically at start of the application
 
 ![](https://github.com/peteral/softplc/blob/master/softplc/images/about-dialog.png)
 
