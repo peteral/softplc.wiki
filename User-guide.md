@@ -32,6 +32,17 @@ The about dialog shows currently detected comminication tasks. This helps to ver
 
 The CPU table shows the currently configured CPUs and presents means for their management.
 
+Columns:
+
+* **Name** - CPU name, just informational
+* **Slot** - cpu slot, used for identification f.e. by network protocols
+* **Mode** - Current mode, one of RUN, STOP, ERROR
+* **Target [ms]** - target CPU cycle time (program execution pace)
+* **Current [ms]** - average duration of last 10 program executions
+* **Block size** - TODO
+* **Max Conn** - TODO
+* **Curr Conn** - TODO
+
 ![](https://github.com/peteral/softplc/blob/master/softplc/images/context-menu-cpu.png)
 
 # CPU Detail
