@@ -16,4 +16,7 @@
 * Memory snapshots
 
 ##1.4.0
+* Modbus TCP protocol
+
+##1.5.0
 * Symbolic memory access
