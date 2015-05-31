@@ -1,14 +1,27 @@
-under construction
+> under construction
+
+# Main application window
 
 ![](https://github.com/peteral/softplc/blob/master/softplc/images/overview.png)
+
+The main window is split into two areas:
+
+* **CPU list** on the left
+* **CPU details** on the right
 
 ![](https://github.com/peteral/softplc/blob/master/softplc/images/menu-file.png)
 
 ![](https://github.com/peteral/softplc/blob/master/softplc/images/about-dialog.png)
 
+# CPU Table
+
 ![](https://github.com/peteral/softplc/blob/master/softplc/images/table-cpus.png)
 
 ![](https://github.com/peteral/softplc/blob/master/softplc/images/context-menu-cpu.png)
+
+# CPU Detail
+
+## Memory configuration
 
 ![](https://github.com/peteral/softplc/blob/master/softplc/images/memory-config-table.png)
 
@@ -16,14 +29,20 @@ under construction
 
 ![](https://github.com/peteral/softplc/blob/master/softplc/images/add-range-dialog.png)
 
+## Program management
+
 ![](https://github.com/peteral/softplc/blob/master/softplc/images/program-table.png)
 
 ![](https://github.com/peteral/softplc/blob/master/softplc/images/context-menu-program.png)
+
+## Memory tables
 
 ![](https://github.com/peteral/softplc/blob/master/softplc/images/memory-tables-table.png)
 
 ![](https://github.com/peteral/softplc/blob/master/softplc/images/context-menu-memory-tables.png)
 
 ![](https://github.com/peteral/softplc/blob/master/softplc/images/context-menu-memory-variables.png)
+
+## Error log
 
 ![](https://github.com/peteral/softplc/blob/master/softplc/images/errorlog-table.png)
