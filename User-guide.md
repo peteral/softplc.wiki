@@ -24,7 +24,7 @@ Note - last opened / saved file is opened automatically at start of the applicat
 
 ![](https://github.com/peteral/softplc/blob/master/softplc/images/about-dialog.png)
 
-The about dialog shows 
+The about dialog shows currently detected comminication tasks. This helps to verify protocols have been installed successfully.
 
 # CPU Table
 
