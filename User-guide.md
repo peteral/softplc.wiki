@@ -20,7 +20,11 @@ The File menu contains the expected standard items:
 
 Note - last opened / saved file is opened automatically at start of the application
 
+## About dialog
+
 ![](https://github.com/peteral/softplc/blob/master/softplc/images/about-dialog.png)
+
+The about dialog shows 
 
 # CPU Table
 
