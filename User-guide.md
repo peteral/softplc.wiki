@@ -56,6 +56,8 @@ The CPU table context menu has following items:
 
 # CPU Detail
 
+The CPU detail information is split into multiple sections organized as tabs.
+
 ## Memory configuration
 
 ![](https://github.com/peteral/softplc/blob/master/softplc/images/memory-config-table.png)
