@@ -14,3 +14,6 @@
 
 ##1.3.0
 * Memory snapshots
+
+##1.4.0
+* Symbolic memory access
