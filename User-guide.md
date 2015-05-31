@@ -56,13 +56,25 @@ The CPU table context menu has following items:
 
 # CPU Detail
 
-The CPU detail information is split into multiple sections organized as tabs.
+The CPU detail information is split into multiple sections organized as tabs. The individual tabs are described in following sections.
 
 ## Memory configuration
 
 ![](https://github.com/peteral/softplc/blob/master/softplc/images/memory-config-table.png)
 
+The **memory config** tab defines all memory areas available to the PLC. Only configured memory areas can be addressed by network protocols.
+
+Columns:
+
+* **Area** - this is the area code and first part of the address (see [Memory access](https://github.com/peteral/softplc/wiki/Memory-access))
+* **Size** - the maximum addressable size in bytes
+
+The context menu has following items:
+
 ![](https://github.com/peteral/softplc/blob/master/softplc/images/context-menu-memory-config.png)
+
+
+### Add range dialog
 
 ![](https://github.com/peteral/softplc/blob/master/softplc/images/add-range-dialog.png)
 
