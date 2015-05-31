@@ -1,1 +1,1 @@
-under construction
+This page describes the syntax needed for accessing addressable memory from scripts and memory tables.
