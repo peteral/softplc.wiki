@@ -96,6 +96,8 @@ The size of all memory areas will be as configured in **Size** field.
 
 ![](https://github.com/peteral/softplc/blob/master/softplc/images/program-table.png)
 
+The program management window is used to define the JavaScript programs executed by the CPU.
+
 ![](https://github.com/peteral/softplc/blob/master/softplc/images/context-menu-program.png)
 
 ## Memory tables
