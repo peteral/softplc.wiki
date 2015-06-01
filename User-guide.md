@@ -85,6 +85,9 @@ The context menu has following items:
 
 The add range dialog simplifies adding multiple memory areas at once.
 
+* **Prefix** - all created memory areas will start with this prefix
+* **Range**
+
 ## Program management
 
 ![](https://github.com/peteral/softplc/blob/master/softplc/images/program-table.png)
