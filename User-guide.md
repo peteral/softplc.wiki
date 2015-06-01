@@ -85,8 +85,12 @@ The context menu has following items:
 
 The add range dialog simplifies adding multiple memory areas at once.
 
-* **Prefix** - all created memory areas will start with this prefix
-* **Range**
+Creates memory areas Pn ... Pm where
+* **P** = prefix
+* **n** = range from
+* **m** = range to
+
+The size of all memory areas will be as configured in **Size** field.
 
 ## Program management
 
