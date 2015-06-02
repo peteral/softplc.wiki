@@ -1,5 +1,3 @@
-> under construction
-
 # Main application window
 
 ![](https://github.com/peteral/softplc/blob/master/softplc/images/overview.png)
