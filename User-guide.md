@@ -117,6 +117,15 @@ The context menu has following items:
 
 ![](https://github.com/peteral/softplc/blob/master/softplc/images/memory-tables-table.png)
 
+The memory tables allow CPU memory observation and manipulation. Wanna just test some variables in your scada system? Create memory area and a corresponding memory table, set the value and there you go.
+
+The left table lists all memory tables of this CPU, the right table shows the memory table selected on the left.
+
+Columns:
+
+* **Variable** - address (see [Memory access](https://github.com/peteral/softplc/wiki/Memory-access))
+* **Current** - 
+
 ![](https://github.com/peteral/softplc/blob/master/softplc/images/context-menu-memory-tables.png)
 
 ![](https://github.com/peteral/softplc/blob/master/softplc/images/context-menu-memory-variables.png)
