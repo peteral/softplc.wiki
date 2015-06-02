@@ -117,7 +117,7 @@ The context menu has following items:
 
 ![](https://github.com/peteral/softplc/blob/master/softplc/images/memory-tables-table.png)
 
-The memory tables allow CPU memory observation and manipulation. Wanna just test some variables in your scada system? Create memory area and a corresponding memory table, set the value and there you go.
+The memory tables allow CPU memory observation and manipulation. Wanna just test some variables in your scada system? Create memory area and a corresponding memory table, set the value and there you go. (Not completely so easy now - you need to add an empty main() function because the CPU needs to be running).
 
 The left table lists all memory tables of this CPU, the right table shows the memory table selected on the left.
 
@@ -129,9 +129,25 @@ Columns:
 * **Current** - current (last read) value from memory
 * **New** - new walue to be written to CPU (values prefixed with "//" are not written - they are commented out). This helps when you want to write multiple data at once but not everything.
 
+The left table context menu has following options:
+
 ![](https://github.com/peteral/softplc/blob/master/softplc/images/context-menu-memory-tables.png)
 
+* **Add** - adds a new memory table
+* **Remove** - removes currently selected memory table
+
+The right table has following context menu options:
+
 ![](https://github.com/peteral/softplc/blob/master/softplc/images/context-menu-memory-variables.png)
+
+* **Add** - Adds a new variable to the memory table
+* **Remove** - Removes currently selected variable from the memory table
+* **Read** - Reads whole table from memory once (only when CPU is running)
+* **Write selected** - writes selected row to memory once (only when CPU is running)
+* **Write all** - writes whole memory table to memory (you can comment out values you don't want to write)
+* **Toggle Comment** - comments / uncomments current row
+*  **Observe** - toggles automatic table updating from memory
+* **Force** - toggles automatic value writing to memory
 
 ## Error log
 
