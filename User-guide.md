@@ -97,8 +97,21 @@ The size of all memory areas will be as configured in **Size** field.
 ![](https://github.com/peteral/softplc/blob/master/softplc/images/program-table.png)
 
 The program management window is used to define the JavaScript programs executed by the CPU.
+The script files are compiled / executed in the same order as defined in this table. The path can be either absolute or relative to the configuration file.
+
+The program in the CPU is only updated when the software starts or the Load to CPU context menu item is clicked.
+
+The context menu has following items:
 
 ![](https://github.com/peteral/softplc/blob/master/softplc/images/context-menu-program.png)
+
+* **Add...** - adds a new source file to the list using open file dialog. Multiple source files can be added at once.
+* **Remove** - removes selected source files
+* **To absolute path** - converts source file path to absolute path
+* **To relative path** - converts source file path to a path relative to the current configuration file
+* **Move up** - moves the source file up the list
+* **Move down** - moves the source file down the list
+* **Load to CPU** - loads the current script files to CPU
 
 ## Memory tables
 
