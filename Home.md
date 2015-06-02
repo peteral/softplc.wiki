@@ -13,4 +13,4 @@ Current functionality:
 - manual access to memory via "variable tables"
 - GUI
 
-Using latest Java FX features available at the moment. Therefore minimum required Java version is **1.8.0_45**. 
+Using latest Java FX features available at the moment. Therefore minimum required Java version is **1.8.0_45** (for development, the installation budle contains corresponding runtime). 
