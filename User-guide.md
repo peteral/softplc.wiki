@@ -121,10 +121,13 @@ The memory tables allow CPU memory observation and manipulation. Wanna just test
 
 The left table lists all memory tables of this CPU, the right table shows the memory table selected on the left.
 
+Note, that the data is only updated when the CPU is running...
+
 Columns:
 
 * **Variable** - address (see [Memory access](https://github.com/peteral/softplc/wiki/Memory-access))
-* **Current** - 
+* **Current** - current (last read) value from memory
+* **New** - new walue to be written to CPU (values prefixed with "//" are not written - they are commented out). This helps when you want to write multiple data at once but not everything.
 
 ![](https://github.com/peteral/softplc/blob/master/softplc/images/context-menu-memory-tables.png)
 
