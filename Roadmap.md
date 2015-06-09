@@ -11,7 +11,7 @@
 
 ***
 
-##[1.2.3](https://github.com/peteral/softplc/releases/tag/v1.2.3) - current version
+##[1.2.4](https://github.com/peteral/softplc/releases/tag/v1.2.4) - current version
 ***
 
 ##1.2.0
