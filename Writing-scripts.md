@@ -49,6 +49,8 @@ Comparison of both possibilities - using memory expressions creates prettier sho
 
 There is no symbolic memory access implemented yet. You can use simple javascript solution in your scripts. However such symbols cannot be accessed in memory tables:
 
+**symbolic.js**
+
 	/**
 	 * Provides symbolic access to memory
 	 */
@@ -72,6 +74,12 @@ There is no symbolic memory access implemented yet. You can use simple javascrip
 			memory.write(address, value);
 		}
 	}
+
+**usage**
+
+	var symbolic = new Symbolic();
+	symbolic.add("var1", "DB1,W0");
+	symbolic.write("var1", 20);
 
 Proper symbolic memory access supported by memory tables is on the roadmap.
 
