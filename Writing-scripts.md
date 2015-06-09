@@ -43,7 +43,7 @@ Example using memory expressions:
 		${"M,W2"} = parseInt(${"M,W2"} + 1);		
 	}
 
-Comparison of both possibilities - using memory expressions creates prettier shorter code but it is no pure javascript. Therefore when using advanced javascript with syntax check you might be facing invalid error messages. Both possibilities are supported, the decision is more a personal preference.
+Comparison of both possibilities - using memory expressions creates prettier shorter code but it is no pure javascript. Therefore when using advanced javascript editors with syntax check you might be facing invalid error messages. Both possibilities are supported, the decision is more a personal preference.
 
 # Symbolic memory access
 
