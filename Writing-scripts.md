@@ -1,6 +1,6 @@
 # Hello world
 
-You can organize your code into multiple javscript files. They are compiled in the same order as defined in your program configuration. Please note that depending on your software structure order can be important.
+You can organize your code into multiple javascript files. They are compiled in the same order as defined in your program configuration. Please note that depending on your software structure order can be important.
 
 The compilation is triggered with the Load to CPU... option of the program table context menu.
 
