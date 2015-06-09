@@ -104,6 +104,7 @@ The context menu has following items:
 ![](https://github.com/peteral/softplc/blob/master/softplc/images/context-menu-program.png)
 
 * **Add...** - adds a new source file to the list using open file dialog. Multiple source files can be added at once.
+* **Add main.js...** - creates a new source files containing empty main method and adds it to the program table
 * **Remove** - removes selected source files
 * **To absolute path** - converts source file path to absolute path
 * **To relative path** - converts source file path to a path relative to the current configuration file
