@@ -1,3 +1,5 @@
+Visit [Releases](https://github.com/peteral/softplc/releases) if looking for download...
+
 # 1.2.5
 * current CPU status (RUN / STOP) saved as part of configuration #31 
 * writing variables fails when some of the selected variables has no value #30
