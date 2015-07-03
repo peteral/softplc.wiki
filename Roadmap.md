@@ -10,9 +10,10 @@
 * Memory snapshots
 
 ### 1.2.5
-* #31 current CPU status (RUN / STOP) saved as part of configuration
-* #30 writing variables fails when some of the selected variables has no value
-* #24 support for S7 DATE_AND_TIME
+* current CPU status (RUN / STOP) saved as part of configuration #31 
+* writing variables fails when some of the selected variables has no value #30
+* support for S7 DATE_AND_TIME #24
+* display current connection count #21 
 
 ***
 ##[1.2.4](https://github.com/peteral/softplc/releases/tag/v1.2.4) - current version
