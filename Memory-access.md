@@ -23,5 +23,5 @@ Supported data types:
 * **REAL** - real - 32 bit floating point
 * **C** - character - 8 bit
 * (not yet supported) **STRING** - S7STRING - header with 1 byte total length + 1 byte actual length
-* (not yet supported) **DT** - S7_DATE_AND_TIME - 8 byte
+* **DT** - S7_DATE_AND_TIME - 8 byte (Variable table format: 2015-07-21 21:20:50.250)
 * **X** - bit
