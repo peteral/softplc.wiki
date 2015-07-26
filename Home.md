@@ -1,6 +1,6 @@
 # Welcome to softplc wiki
 
-![](https://github.com/peteral/softplc/blob/master/softplc/images/overview.png)
+![](https://github.com/peteral/softplc/blob/develop/softplc/images/overview.png)
 
 Download latest release [here](https://github.com/peteral/softplc/releases)...
 
