@@ -103,9 +103,14 @@ The context menu has following items:
 
 ![](https://github.com/peteral/softplc/blob/develop/softplc/images/context-menu-snapshots.png)
 
-* **Add** - adds a new table row
-* **Add range** - shows the Add range dialog - see next paragraph
-* **Remove** - removes currently selected row
+* **New...** - creates a new memory snapshot containing current memory contents
+* **Overwrite** - overwrites selected files with current memory contents
+* **Import...** - adds an existing snapshot file to the project
+* **Load** - loads content of the snapshot file to cpu memory
+* **Delete** - removes snapshot file from project (note - files are not remove on disk)
+* **To absolute path** - converts file name to absolute path
+* **To relative path** - converts file name to a path relative to the project configuration file
+* **Reset memory** - resets the current cpu memory to zeros
 
 ## Program management
 
