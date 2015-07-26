@@ -88,6 +88,25 @@ Creates memory areas Pn ... Pm where
 
 The size of all memory areas will be as configured in **Size** field.
 
+## Memory snapshots
+
+![](https://github.com/peteral/softplc/blob/develop/softplc/images/snapshots-table.png)
+
+The **Snapshots** allows saving current cpu memory status to disk and restore it either on program start or on demand.
+
+Columns:
+
+* **Load on start** - when checked, then the snapshot will be loaded automatically on program start. When more than one entries are marked, then the first entry found is used, others ignored.
+* **File** - location of the snapshot file
+
+The context menu has following items:
+
+![](https://github.com/peteral/softplc/blob/develop/softplc/images/context-menu-snapshots.png)
+
+* **Add** - adds a new table row
+* **Add range** - shows the Add range dialog - see next paragraph
+* **Remove** - removes currently selected row
+
 ## Program management
 
 ![](https://github.com/peteral/softplc/blob/master/softplc/images/program-table.png)
