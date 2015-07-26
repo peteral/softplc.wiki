@@ -1,6 +1,6 @@
 # Main application window
 
-![](https://github.com/peteral/softplc/blob/master/softplc/images/overview.png)
+![](https://github.com/peteral/softplc/blob/develop/softplc/images/overview.png)
 
 The main window is split into two areas:
 
@@ -69,13 +69,11 @@ Columns:
 
 The context menu has following items:
 
-![](https://github.com/peteral/softplc/blob/master/softplc/images/context-menu-memory-config.png)
+![](https://github.com/peteral/softplc/blob/develop/softplc/images/context-menu-memory-config.png)
 
 * **Add** - adds a new table row
 * **Add range** - shows the Add range dialog - see next paragraph
 * **Remove** - removes currently selected row
-* **Save snapshot** - not yet implemented
-* **Load snapshot** - not yet implemented
 
 ### Add range dialog
 
