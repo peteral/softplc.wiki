@@ -27,13 +27,13 @@ The View menu currently contains only one item:
 
 ## About dialog
 
-![](https://github.com/peteral/softplc/blob/master/softplc/images/about-dialog.png)
+![](https://github.com/peteral/softplc/blob/develop/softplc/images/about-dialog.png)
 
 The about dialog shows currently detected comminication tasks. This helps to verify protocols have been installed successfully.
 
 # CPU Table
 
-![](https://github.com/peteral/softplc/blob/master/softplc/images/table-cpus.png)
+![](https://github.com/peteral/softplc/blob/develop/softplc/images/table-cpus.png)
 
 The CPU table shows the currently configured CPUs and presents means for their management.
 
@@ -50,7 +50,7 @@ Columns:
 
 The CPU table context menu has following items:
 
-![](https://github.com/peteral/softplc/blob/master/softplc/images/context-menu-cpu.png)
+![](https://github.com/peteral/softplc/blob/develop/softplc/images/context-menu-cpu.png)
 
 * **Add** - adds a new CPU to the PLC
 * **Delete** - deletes currently selected CPU from the PLC
@@ -65,7 +65,7 @@ The CPU detail information is split into multiple sections organized as tabs. Th
 
 ## Memory configuration
 
-![](https://github.com/peteral/softplc/blob/master/softplc/images/memory-config-table.png)
+![](https://github.com/peteral/softplc/blob/develop/softplc/images/memory-config-table.png)
 
 The **memory config** tab defines all memory areas available to the PLC. Only configured memory areas can be addressed by network protocols.
 
@@ -84,7 +84,7 @@ The context menu has following items:
 
 ### Add range dialog
 
-![](https://github.com/peteral/softplc/blob/master/softplc/images/add-range-dialog.png)
+![](https://github.com/peteral/softplc/blob/develop/softplc/images/add-range-dialog.png)
 
 The add range dialog simplifies adding multiple memory areas at once.
 
@@ -121,7 +121,7 @@ The context menu has following items:
 
 ## Program management
 
-![](https://github.com/peteral/softplc/blob/master/softplc/images/program-table.png)
+![](https://github.com/peteral/softplc/blob/develop/softplc/images/program-table.png)
 
 The program management window is used to define the JavaScript programs executed by the CPU.
 The script files are compiled / executed in the same order as defined in this table. The path can be either absolute or relative to the configuration file.
@@ -130,7 +130,7 @@ The program in the CPU is only updated when the software starts or the Load to C
 
 The context menu has following items:
 
-![](https://github.com/peteral/softplc/blob/master/softplc/images/context-menu-program.png)
+![](https://github.com/peteral/softplc/blob/develop/softplc/images/context-menu-program.png)
 
 * **Add...** - adds a new source file to the list using open file dialog. Multiple source files can be added at once.
 * **Add main.js...** - creates a new source files containing empty main method and adds it to the program table
@@ -143,7 +143,7 @@ The context menu has following items:
 
 ## Memory tables
 
-![](https://github.com/peteral/softplc/blob/master/softplc/images/memory-tables-table.png)
+![](https://github.com/peteral/softplc/blob/develop/softplc/images/memory-tables-table.png)
 
 The memory tables allow CPU memory observation and manipulation. Wanna just test some variables in your scada system? Create memory area and a corresponding memory table, set the value and there you go. (Not completely so easy now - you need to add an empty main() function because the CPU needs to be running).
 
@@ -159,14 +159,14 @@ Columns:
 
 The left table context menu has following options:
 
-![](https://github.com/peteral/softplc/blob/master/softplc/images/context-menu-memory-tables.png)
+![](https://github.com/peteral/softplc/blob/develop/softplc/images/context-menu-memory-tables.png)
 
 * **Add** - adds a new memory table
 * **Remove** - removes currently selected memory table
 
 The right table has following context menu options:
 
-![](https://github.com/peteral/softplc/blob/master/softplc/images/context-menu-memory-variables.png)
+![](https://github.com/peteral/softplc/blob/develop/softplc/images/context-menu-memory-variables.png)
 
 * **Add** - Adds a new variable to the memory table
 * **Remove** - Removes currently selected variable from the memory table
@@ -179,4 +179,4 @@ The right table has following context menu options:
 
 ## Error log
 
-![](https://github.com/peteral/softplc/blob/master/softplc/images/errorlog-table.png)
+![](https://github.com/peteral/softplc/blob/develop/softplc/images/errorlog-table.png)
