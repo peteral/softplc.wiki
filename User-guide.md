@@ -153,7 +153,7 @@ Note, that the data is only updated when the CPU is running...
 
 Columns:
 
-* **Variable** - address (see [Memory access](https://github.com/peteral/softplc/wiki/Memory-access))
+* **Variable** - address (see [Memory access](https://github.com/peteral/softplc/wiki/Memory-access)), you can also use symbols here (see symbol table)
 * **Current** - current (last read) value from memory
 * **New** - new walue to be written to CPU (values prefixed with "//" are not written - they are commented out). This helps when you want to write multiple data at once but not everything.
 
