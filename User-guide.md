@@ -177,6 +177,24 @@ The right table has following context menu options:
 *  **Observe** - toggles automatic table updating from memory
 * **Force** - toggles automatic value writing to memory
 
+## Symbol table
+
+The symbol table allows to specify symbols (names) for addresses and then access memory via these names. This leads to more readable code which is not depending on specific addresses. The symbols can be used in memory tables and in scripts when using memory.read, memory.write and memory.parse commands.
+
+![](https://github.com/peteral/softplc/blob/develop/softplc/images/symbol-table.png)
+
+Columns:
+
+* **Name** - name to be used in scripts and memory tables, should be unique. Non-unique is not checked, just the first symbol found is used.
+* **Address** - address (see [Memory access](https://github.com/peteral/softplc/wiki/Memory-access))
+
+The context menu has following options:
+
+![](https://github.com/peteral/softplc/blob/develop/softplc/images/context-menu-symbol-table.png)
+
+* **Add** - adds a new symbol table
+* **Remove** - removes currently selected symbols
+
 ## Error log
 
 ![](https://github.com/peteral/softplc/blob/develop/softplc/images/errorlog-table.png)
