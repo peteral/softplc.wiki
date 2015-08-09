@@ -14,4 +14,4 @@ Additional network protocol implementations can be plugged in by adding the corr
 
 All detected task / response factories are displayed in the about dialog. This is where you can verify your configuration:
 
-![](https://github.com/peteral/softplc/blob/master/softplc/images/about-dialog.png)
+![](https://github.com/peteral/softplc/blob/develop/softplc/images/about-dialog.png)
