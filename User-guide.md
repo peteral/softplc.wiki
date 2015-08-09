@@ -46,7 +46,7 @@ Columns:
 * **Current [ms]** - average duration of last 10 program executions
 * **Block size** - TODO
 * **Max Conn** - TODO
-* **Curr Conn** - TODO
+* **Curr Conn** - Number of curretly open connections to this CPU. Set to 0 when CPU is stopped even if the connections might not time out yet.
 
 The CPU table context menu has following items:
 
