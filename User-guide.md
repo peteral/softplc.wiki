@@ -9,7 +9,7 @@ The main window is split into two areas:
 
 The File menu contains the expected standard items:
 
-![](https://github.com/peteral/softplc/blob/master/softplc/images/menu-file.png)
+![](https://github.com/peteral/softplc/blob/develop/softplc/images/menu-file.png)
 
 * **New** - creates a new empty PLC
 * **Save** - saves current configuration to disk
@@ -17,6 +17,13 @@ The File menu contains the expected standard items:
 * **Open** - opens a configuration file
 
 Note - last opened / saved file is opened automatically at start of the application
+
+The View menu currently contains only one item:
+
+![](https://github.com/peteral/softplc/blob/develop/softplc/images/menu-view.png)
+
+* **Always on top** - toggles the option to keep the application on top of all other windows
+
 
 ## About dialog
 
