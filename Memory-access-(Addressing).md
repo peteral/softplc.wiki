@@ -18,13 +18,16 @@ Examples:
 * I,B0,5
 
 Supported data types:
-* **B** - byte - 8 bit unsigned
-* **I** - int - 16 bit signed
-* **W** - word - 16 bit unsigned
-* **DW** - dword - 32 bit unsigned
-* **DI** - dint - 32 bit signed
-* **REAL** - real - 32 bit floating point
-* **C** - character - 8 bit
-* (not yet supported) **STRING** - S7STRING - header with 1 byte total length + 1 byte actual length
-* **DT** - S7_DATE_AND_TIME - 8 byte (Variable table format local ISO: 2015-07-21T21:20:50.250)
-* **X** - bit
+
+| Data type | Name | Description |
+| --- | --- | --- |
+| **B** | byte | 8 bit unsigned |
+| **I** | int | 16 bit signed |
+| **W** | word | 16 bit unsigned |
+| **DW** | dword | 32 bit unsigned |
+| **DI** | dint | 32 bit signed |
+| **REAL** | real | 32 bit floating point |
+| **C** | character | 8 bit |
+| **STRING** | S7STRING | (not yet supported) header with 1 byte total length + 1 byte actual length |
+| **DT** | S7_DATE_AND_TIME | 8 byte (Variable table format local ISO: 2015-07-21T21:20:50.250) |
+| **X** | bit | boolean true/false 0/1 also supported |
