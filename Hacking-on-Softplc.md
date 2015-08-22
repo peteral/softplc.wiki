@@ -6,7 +6,7 @@ Feel free to fork and start hacking. Pull requests are welcome.
 * Maven embedded into Eclipse
 * Inno Setup for installer (invoked by ant build)
 
-**Problem** - want to use maven dependency management but java-fx build including a nice installer.
+**Problem** - want to use maven dependency management but e(fx)clipse build including a nice installer at the same time.
 
 **My solution:**
 * define dependencies via maven
