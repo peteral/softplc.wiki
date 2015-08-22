@@ -1,12 +1,15 @@
 This page describes the syntax needed for accessing addressable memory from scripts and memory tables.
 
 Syntax: **A,Tnnn[.b][:ss][,mm]**
-* **A** - memory area as defined by user
-* **T** - data type see list of supported data types
-* **nnn** - byte offset
-* **b** - bit number
-* **ss** - size (for strings)
-* **mm** - number of elements (arrays used if mm > 1)
+
+| Prefix | Description |
+| --- | --- |
+| **A** | memory area as defined by user |
+| **T** | data type see list of supported data types |
+| **nnn** | byte offset |
+| **b** | bit number |
+| **ss** | size (for strings) |
+| **mm** | number of elements (arrays used if mm > 1) |
 
 Examples:
 * DB100,X100.2
