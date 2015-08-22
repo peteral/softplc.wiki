@@ -8,9 +8,11 @@ When the PLC is started function main is executed with the target CPU cycle time
 
 A simple hello world script example (main.js):
 
-	main = function() {
-		logger.info("Hello world...");
-	}
+```javascript
+main = function() {
+	logger.info("Hello world...");
+}
+```
 
 The log file contains following output (C:\Users\[current-user]\AppData\Local\Softplc\app\softplc.log.0):
 
@@ -28,18 +30,21 @@ The log file contains following output (C:\Users\[current-user]\AppData\Local\So
 
 The addressable memory can be accessed by using the memory object (see API - memory):
 
-	main = function() {
-		memory.write("M,W2", parseInt(memory.read("M,W2")) + 1);		
-	}
+```javascript
+main = function() {
+	memory.write("M,W2", parseInt(memory.read("M,W2")) + 1);		
+}
+```
 
 # Symbolic memory access
 
 Symbolic memory access is available. Just define the symbols in the CPU symbol table and then use symbol names instead of the addresses:
 
-	main = function() {
-		memory.write("counter", memory.read("counter") + 1);		
-	}
-
+```javascript
+main = function() {
+	memory.write("counter", memory.read("counter") + 1);		
+}
+```
 
 # API
 
@@ -61,8 +66,10 @@ Methods are interesting for writing javascript function:
 
 Example:
 
-	memory.write("M,W2", parseInt(memory.read("M,W2")) + 1);
-	var x = memory.read("M,W2");
-	memory.parse("M,W2", "20");
+```javascript
+memory.write("M,W2", parseInt(memory.read("M,W2")) + 1);
+var x = memory.read("M,W2");
+memory.parse("M,W2", "20");
+```
 
 
