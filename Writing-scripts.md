@@ -45,7 +45,7 @@ Symbolic memory access is available. Just define the symbols in the CPU symbol t
 
 ##logger
 
-The **logger** is a [java.util.Logger](https://docs.oracle.com/javase/8/docs/api/java/util/logging/Logger.html) (see link for API description) named **cpu.[slot]** where [slot] slot is the slot of the current PLC. 
+The **logger** object is a [java.util.Logger](https://docs.oracle.com/javase/8/docs/api/java/util/logging/Logger.html) (see link for API description) named **cpu.[slot]** where [slot] slot is the slot of the current PLC. 
 
 See [logger configuration](https://github.com/peteral/softplc/wiki/Logger-configuration)
 
@@ -54,7 +54,7 @@ See [logger configuration](https://github.com/peteral/softplc/wiki/Logger-config
 
 The **memory** object allows interaction with the addressable memory of current CPU.
 
-Two methods are interesting for writing javascript function:
+Methods are interesting for writing javascript function:
 * **Object read(String address)** - reads variable from memory
 * **void write(String address, Object value)** - writes variable to memory
 * **void parse(String address, String value)** - writes variable to memory, parses string based on data type
