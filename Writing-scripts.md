@@ -55,11 +55,14 @@ See [logger configuration](https://github.com/peteral/softplc/wiki/Logger-config
 The **memory** object allows interaction with the addressable memory of current CPU.
 
 Methods are interesting for writing javascript function:
-* **Object read(String address)** - reads variable from memory
-* **void write(String address, Object value)** - writes variable to memory
-* **void parse(String address, String value)** - writes variable to memory, parses string based on data type
+* **Object read(String address)** - reads variable from memory, the result is converted according to the data type used in the address string
+* **void write(String address, Object value)** - writes variable to memory, the value must be convertable to the data type requested in the address string
+* **void parse(String address, String value)** - writes variable to memory, parses value string based on data type in the address string
 
 Example:
 
 	memory.write("M,W2", parseInt(memory.read("M,W2")) + 1);
+	var x = memory.read("M,W2");
+	memory.parse("M,W2", "20");
+
 
