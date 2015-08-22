@@ -2,7 +2,7 @@
 
 Java 1.8.0_45 runtime is deployed as part of the bundle.
 
-The installation procedure is a simple next -> next -> next. The software is installed under **C:\Users\[current-user]\AppData\Local\Softplc**
+The installation procedure is a simple next -> next -> next. The software is installed under **C:\Users\\[current-user]\AppData\Local\Softplc**
 
 This folder contains logger.properties file for logger configuration (in sub-folder resources) and application log files.
 
