@@ -37,7 +37,7 @@ The addressable memory can be accessed by using the memory object (see API - mem
 Symbolic memory access is available. Just define the symbols in the CPU symbol table and then use symbol names instead of the addresses:
 
 	main = function() {
-		memory.write("counter", memory.read("counter) + 1);		
+		memory.write("counter", memory.read("counter") + 1);		
 	}
 
 
